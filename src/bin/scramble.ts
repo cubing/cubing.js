@@ -87,7 +87,7 @@ const args = run(
   ),
   {
     programName: basename(argv[1]),
-    description: message`Example: order 3x3x3 "R U R' U R U2' R'"`,
+    description: message`Example: scramble 333`,
     help: "option",
     completion: {
       option: {
