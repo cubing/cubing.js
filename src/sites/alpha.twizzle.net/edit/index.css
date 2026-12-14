@@ -18,23 +18,20 @@ twizzle-app {
 
 puzzle-pane {
   grid-area: "puzzle";
-
   background-size: 32px 32px;
   background-position:
     0 0,
     16px 16px;
-
   display: grid;
-
   overflow: hidden;
-}
 
-puzzle-pane.loading {
-  place-content: center;
-}
+  &.loading {
+    place-content: center;
+  }
 
-puzzle-pane twisty-player {
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
+  & twisty-player {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
 }

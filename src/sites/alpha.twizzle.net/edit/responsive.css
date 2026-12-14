@@ -9,6 +9,7 @@ control-pane {
 }
 
 /* Vertical Layout */
+/* TODO: refactor once https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@custom-media becomes widely available. */
 @media (max-width: 640px) and (min-height: 640px), (orientation: portrait) {
   twizzle-app {
     grid-template: "puzzle" "control";
