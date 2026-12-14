@@ -8,11 +8,7 @@ type VisualizationStrategyPropInputs = {
 };
 
 export type VisualizationStrategy =
-  | "Cube3D"
-  | "2D"
-  | "experimental-2D-LL"
-  | "experimental-2D-LL-face"
-  | "PG3D";
+  "Cube3D" | "2D" | "experimental-2D-LL" | "experimental-2D-LL-face" | "PG3D";
 
 export class VisualizationStrategyProp extends TwistyPropDerived<
   VisualizationStrategyPropInputs,

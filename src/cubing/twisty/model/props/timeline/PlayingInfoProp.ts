@@ -5,8 +5,7 @@ import {
 import { TwistyPropSource } from "../TwistyProp.ts";
 
 export type SimpleDirection =
-  | typeof Direction.Forwards
-  | typeof Direction.Backwards;
+  typeof Direction.Forwards | typeof Direction.Backwards;
 
 export interface PlayingInfo {
   playing: boolean;

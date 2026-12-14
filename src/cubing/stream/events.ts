@@ -38,6 +38,4 @@ export interface ProxyResetEvent {
   event: "reset";
 }
 export type ProxyEvent =
-  | ProxyMoveEvent
-  | ProxyOrientationEvent
-  | ProxyResetEvent;
+  ProxyMoveEvent | ProxyOrientationEvent | ProxyResetEvent;

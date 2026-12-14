@@ -10,8 +10,7 @@ const smartTimestamps = {
 };
 
 export type TimestampRequest =
-  | MillisecondTimestamp
-  | keyof typeof smartTimestamps;
+  MillisecondTimestamp | keyof typeof smartTimestamps;
 
 export class TimestampRequestProp extends SimpleTwistyPropSource<TimestampRequest> {
   override getDefaultValue(): TimestampRequest {
