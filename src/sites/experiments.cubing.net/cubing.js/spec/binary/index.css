@@ -32,17 +32,23 @@ table {
   width: 100%;
 }
 
-thead,
-tbody {
-  border: 2px solid black;
-}
-
 td {
   width: 1.5em;
   height: 1.5em;
   border: 1px solid rgba(0, 0, 0, 0.25);
   padding: 0.2em 0.1em;
   white-space: nowrap;
+}
+
+table,
+thead,
+thead td {
+  border-top: none;
+}
+
+thead,
+tbody {
+  border: 2px solid black;
 }
 
 thead td {
@@ -83,12 +89,6 @@ thead td:nth-child(32) {
 .format-indicator {
   background: rgba(0, 0, 0, 0.5);
   color: white;
-}
-
-table,
-thead,
-thead td {
-  border-top: none;
 }
 
 .optional {

@@ -96,6 +96,10 @@ section#puzzle-settings :first-child {
   grid-column: 1 / 3;
 }
 
+button-grid button {
+  margin-bottom: 0;
+}
+
 control-pane select:hover,
 control-pane button:hover,
 control-pane select:focus,
@@ -128,10 +132,6 @@ button-grid[hidden],
 section#puzzle-settings[hidden] {
   /* 🤷‍♀️ */
   display: none;
-}
-
-button-grid button {
-  margin-bottom: 0;
 }
 
 input:disabled + label {
