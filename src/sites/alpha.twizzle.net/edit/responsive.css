@@ -17,6 +17,7 @@ control-pane {
   }
 
   control-pane {
+    border-left: unset;
     border-top: 1px solid rgba(0, 0, 0, 0.25);
   }
 }
