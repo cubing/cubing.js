@@ -1,4 +1,5 @@
 import {
+  type BluetoothPuzzle,
   connectSmartPuzzle,
   debugKeyboardConnect,
   type MoveEvent,
@@ -217,6 +218,7 @@ class ConfigUI {
 
 class SelectUI {
   private app: TwizzleExplorerApp; // Moved automatically for erasable syntax.
+  #inputPuzzle?: BluetoothPuzzle;
 
   constructor(app: TwizzleExplorerApp) {
     this.app = app;
@@ -300,9 +302,12 @@ class SelectUI {
       case "bluetooth":
       case "keyboard": {
         void (async (): Promise<void> => {
+          // Disconnect the previous input so its moves are not applied again.
+          this.#inputPuzzle?.disconnect();
           const inputPuzzle = await (action === "bluetooth"
             ? connectSmartPuzzle
             : debugKeyboardConnect)();
+          this.#inputPuzzle = inputPuzzle;
           inputPuzzle.addAlgLeafListener((e: MoveEvent) => {
             this.app.twistyPlayer.experimentalAddAlgLeaf(e.latestAlgLeaf);
           });
