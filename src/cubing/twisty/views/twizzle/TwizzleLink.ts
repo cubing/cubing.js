@@ -91,14 +91,8 @@ export class TwizzleLink extends ManagedCustomElement {
       this.addElement(this.a);
     }
     this.removeCSS(twizzleLinkCSS);
-    const cssIndex = this.shadow.adoptedStyleSheets.indexOf(twizzleLinkCSS);
-    if (typeof cssIndex !== "undefined") {
-      this.shadow.adoptedStyleSheets.splice(cssIndex, cssIndex + 1);
-    }
-    this.#cssCDNForumTweaksElem?.remove();
   }
 
-  #cssCDNForumTweaksElem?: HTMLStyleElement;
   #scrollableRegion?: HTMLDivElement;
   #responsiveWrapper?: HTMLDivElement;
   #moveCountElem?: HTMLSpanElement;

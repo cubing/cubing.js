@@ -27,8 +27,8 @@ export class ManagedCustomElement extends HTMLElementShim {
 
   protected removeCSS(cssSource: CSSStyleSheet) {
     const cssIndex = this.shadow.adoptedStyleSheets.indexOf(cssSource);
-    if (typeof cssIndex !== "undefined") {
-      this.shadow.adoptedStyleSheets.splice(cssIndex, cssIndex + 1);
+    if (cssIndex !== -1) {
+      this.shadow.adoptedStyleSheets.splice(cssIndex, 1);
     }
   }
 
