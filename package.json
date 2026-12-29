@@ -105,7 +105,7 @@
     "playwright": "^1.65.0",
     "printable-shell-command": "^5.3.2",
     "tsdown": ">=0.23.7",
-    "typedoc": "^0.28.20",
+    "typedoc-ts7": "^0.28.24",
     "zod": "^4.6.7"
   },
   "files": [
