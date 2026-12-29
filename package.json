@@ -90,7 +90,6 @@
     "@types/dom-speech-recognition": "^0.0.12",
     "@types/mocha": "^10.0.10",
     "@types/node": "^26.6.6",
-    "@typescript/native-preview": "^7.0.0-dev.20260707.2",
     "@web/dev-server-esbuild": "^2.0.1",
     "@web/test-runner": "^1.0.1",
     "@web/test-runner-playwright": "^1.0.1",
@@ -106,6 +105,7 @@
     "printable-shell-command": "^5.3.2",
     "tsdown": ">=0.23.7",
     "typedoc-ts7": "^0.28.24",
+    "typescript": "^7.1.2",
     "zod": "^4.6.7"
   },
   "files": [
