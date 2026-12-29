@@ -10,7 +10,7 @@ Note: The \`types\` target is slow. Expect several seconds.
 
 export default defineConfig({
   entry: packageEntryPoints.map((entry) => new Path("..").join(entry).path),
-  dts: { emitDtsOnly: true },
+  dts: { dtsOnly: true },
   format: "esm",
   outDir: "../dist/lib/cubing/",
   fixedExtension: false,
